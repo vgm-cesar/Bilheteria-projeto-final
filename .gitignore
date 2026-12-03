@@ -1,0 +1,13 @@
+node_modules/
+test-results/
+playwright-report/
+
+# sistema e editores
+.DS_Store
+.vscode/
+.idea/
+
+# logs e variáveis de ambiente
+*.log
+.env
+.env.*
