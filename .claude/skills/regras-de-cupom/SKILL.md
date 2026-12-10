@@ -1,0 +1,14 @@
+---
+name: regras-de-cupom
+description: Guia das regras de cupom da Bilheteria (onde estão na wiki, o que mais importa para teste e as lacunas). Use ao escrever, revisar ou executar casos de teste de compra com cupom.
+---
+# Regras de cupom
+A regra oficial está na wiki do time: página Cupons. Consulte sempre (ler_pagina) antes de escrever ou revisar um caso. Os dados do ambiente estão na página Dados-de-teste.
+
+O que mais importa para teste:
+- Desconto em porcentagem sobre o total, arredondado para o centavo. Ex.: 2 × R$ 80,00 com FREVO10 = R$ 144,00.
+- Vale até a data de validade, inclusive (NATAL15 vence em 10/12/2026, que é o "hoje" do ambiente).
+- O código ignora maiúsculas, minúsculas e espaços nas pontas.
+- Mensagens: "Cupom inválido." e "Cupom vencido."
+
+Lacuna: a mesma pessoa pode usar o mesmo cupom em mais de um pedido? A wiki diz que não há regra. Pergunte antes de decidir.
