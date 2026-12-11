@@ -11,3 +11,7 @@ playwright-report/
 *.log
 .env
 .env.*
+
+# Claude Code e Playwright MCP
+.claude/settings.local.json
+.playwright-mcp/
