@@ -70,7 +70,7 @@ export function paginaEvento(evento: Evento, hoje: string, usuario: string, avis
   <input id="quantidade" name="quantidade" type="number" min="1" max="4" value="${esc(form?.quantidade ?? '1')}">
   <label for="cupom">Cupom (opcional)</label>
   <input id="cupom" name="cupom" type="text" value="${esc(form?.cupom ?? '')}">
-  <button type="submit">Comprar</button>
+  <button type="submit">Finalizar compra</button>
 </form>`
     : '';
   return layout(

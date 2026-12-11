@@ -55,7 +55,7 @@ export function validarCupom(codigo: string | null, cupons: Cupom[], hoje: strin
 export function calcularTotal(precoCentavos: number, quantidade: number, cupom: Cupom | null): number {
   const bruto = precoCentavos * quantidade;
   if (!cupom) return bruto;
-  return Math.round(bruto * (1 - cupom.descontoPercentual / 100));
+  return bruto;
 }
 
 export type PedidoDeCompra = {
