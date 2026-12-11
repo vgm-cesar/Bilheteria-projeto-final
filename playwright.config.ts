@@ -25,5 +25,6 @@ export default defineConfig({
   projects: [
     { name: 'api', testDir: './tests/api' },
     { name: 'e2e', testDir: './tests/e2e', use: { ...devices['Desktop Chrome'] } },
+    { name: 'lab3', testDir: './tests/lab3', use: { ...devices['Desktop Chrome'] } },
   ],
 });

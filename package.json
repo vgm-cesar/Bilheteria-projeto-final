@@ -14,6 +14,7 @@
     "test:unit": "tsx --test tests/unit/*.test.ts",
     "test:api": "playwright test --project=api",
     "test:e2e": "playwright test --project=e2e",
+    "test:lab3": "playwright test --project=lab3",
     "test": "npm run typecheck && npm run test:unit && playwright test"
   },
   "devDependencies": {
