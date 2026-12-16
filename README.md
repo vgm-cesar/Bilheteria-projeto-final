@@ -88,4 +88,4 @@ A data de "hoje" é fixa em 10/12/2026, para os testes não dependerem do relóg
 
 A cliente (Ana Souza) começa com 3 pedidos: #1 (Festival de Frevo, 2 ingressos) e #2 (Stand-up, 1 ingresso) pagos, e #3 (Festival de Frevo, 1 ingresso) cancelado.
 
-Cupons cadastrados: `FREVO10`, `NATAL15` e `QA20`. As regras de cada um estão na wiki.
+Cupons cadastrados: `FREVO10`, `NATAL15` e `QA20`. As regras de cada um estão na wiki. Desde o BIL-212, eles são validados, mas não dão desconto (veja o `CHANGELOG.md`).

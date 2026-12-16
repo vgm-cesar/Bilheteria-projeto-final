@@ -51,7 +51,7 @@ export function validarCupom(codigo: string | null, cupons: Cupom[], hoje: strin
   return { ok: true, valor: cupom };
 }
 
-/** Total em centavos, com o desconto do cupom arredondado para o centavo mais próximo. */
+/** Total em centavos. Desde o BIL-212 (14/12/2026) o cupom é validado, mas não dá desconto: o total é o valor cheio. */
 export function calcularTotal(precoCentavos: number, quantidade: number, cupom: Cupom | null): number {
   const bruto = precoCentavos * quantidade;
   if (!cupom) return bruto;

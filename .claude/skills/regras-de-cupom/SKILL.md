@@ -6,7 +6,7 @@ description: Guia das regras de cupom da Bilheteria (onde estão na wiki, o que 
 A regra oficial está na wiki do time: página Cupons. Consulte sempre (ler_pagina) antes de escrever ou revisar um caso. Os dados do ambiente estão na página Dados-de-teste.
 
 O que mais importa para teste:
-- Desconto em porcentagem sobre o total, arredondado para o centavo. Ex.: 2 × R$ 80,00 com FREVO10 = R$ 144,00.
+- Desde o BIL-212 (14/12/2026), o cupom é validado, mas não dá desconto: o total é o valor cheio. Ex.: 2 × R$ 80,00 com FREVO10 = R$ 160,00.
 - Vale até a data de validade, inclusive (NATAL15 vence em 10/12/2026, que é o "hoje" do ambiente).
 - O código ignora maiúsculas, minúsculas e espaços nas pontas.
 - Mensagens: "Cupom inválido." e "Cupom vencido."
