@@ -10,7 +10,7 @@ Na **wiki do time**, fora do repositório: https://github.com/vgm-cesar/Bilheter
 
 O projeto já vem com um servidor MCP (`mcp/wiki.mjs`) que dá ao Claude Code acesso a essa wiki, com três ferramentas: `listar_paginas`, `ler_pagina` e `buscar`. Ele é ligado automaticamente pelo arquivo `.mcp.json`. Na primeira vez, o Claude Code pede para você aprovar o servidor `wiki`. Precisa de internet.
 
-> A wiki é a fonte oficial. Se o sistema fizer diferente do que ela diz, desconfie do sistema.
+> A wiki é a fonte oficial. Exceção por enquanto: a página Cupons ainda não reflete o BIL-212, e nesse ponto vale o `CHANGELOG.md`.
 
 ## Requisitos
 

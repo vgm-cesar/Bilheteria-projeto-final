@@ -7,7 +7,7 @@ A regra oficial está na wiki do time: página Cancelamento-e-reembolso. Consult
 
 O que mais importa para teste:
 - Cancelamento até 7 dias antes do evento. A Feira de Tecnologia está a exatamente 7 dias; o Stand-up, a 4.
-- O reembolso devolve o valor pago, já com o desconto do cupom. Ex.: pago R$ 144,00 com FREVO10, reembolso de R$ 144,00.
+- O reembolso devolve o valor pago. Desde o BIL-212, o cupom não dá desconto: pago R$ 160,00 com FREVO10, reembolso de R$ 160,00.
 - Os ingressos voltam a ficar disponíveis.
 - Mensagens: "Cancelamento permitido somente até 7 dias antes do evento." e "Este pedido já está cancelado."
 
