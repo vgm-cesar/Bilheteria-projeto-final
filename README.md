@@ -4,6 +4,8 @@ Aplicação de exemplo do curso de IA para QA: uma bilheteria de eventos pequena
 
 **Este repositório tem só o código.** Não há testes automatizados, casos de teste nem documentação de regras no repositório: criar os testes e os casos é o trabalho de vocês.
 
+> Nesta branch (`lab-4`) há uma suíte pequena de API em `tests/lab4/`, usada no Laboratório 4 do M5 (`npm run test:lab4`). Ela já tem um teste vermelho de propósito: o reembolso de um pedido com cupom.
+
 ## Onde estão as regras de negócio?
 
 Na **wiki do time**, fora do repositório: https://github.com/vgm-cesar/Bilheteria-projeto-final/wiki
